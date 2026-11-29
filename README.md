@@ -1,5 +1,7 @@
 # Environment-Sense-MiniBoard
 
+![Environment-Sense-MiniBoard 3D view](pcb1.JPG)
+
 A small BME280 environmental sensor breakout board designed in KiCad.
 
 The board is designed to make it easy to connect a BME280 sensor to a microcontroller using the I²C communication interface.
