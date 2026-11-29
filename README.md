@@ -19,6 +19,8 @@ Environment-Sense-MiniBoard is a compact PCB project featuring:
 
 The project was created as a learning exercise in electronic schematic design and PCB layout using KiCad.
 
+![Environment-Sense-MiniBoard 3D view](pcb2.JPG)
+
 ## Features
 
 - BME280 temperature, humidity and pressure sensor
